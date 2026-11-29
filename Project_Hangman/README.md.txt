@@ -6,13 +6,13 @@
 **Project Name:** Hangman Game
 
 ## Student Details
-- Name: Parth Arora
-- Roll Number: 26CSU426 
+- Name: Vandita Pal
+- Roll Number: 26CSU125
 - Team Members: Palak Yadav -: 26CSU117
 	      : Sahebveer Singh -: 26CSU410 
               : Aarush Yadav -: 26CSU128 
               : Sanvi Gulati -: 26CSU121
-              : Vandita Pal -: 26CSU125 
+              : Parth Arora -: 26CSU426 
 
 ## Project Description
 Hangman is a word-guessing game developed using the C programming language. The player attempts to guess a hidden word by entering letters and tries to complete the word within the allowed attempts.
